@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "430842916462",
+    "project_id": "pesantren-management",
+    "storage_bucket": "pesantren-management.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:430842916462:android:7facdaf06ea2feabe9007f",
+        "android_client_info": {
+          "package_name": "com.example.uts_mobile_teori2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0fpGuXPrUuGvedaigJSo0eQXr6chsde0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

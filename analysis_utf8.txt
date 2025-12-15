@@ -1,0 +1,149 @@
+﻿Analyzing uts_mobile_teori2...                                  
+
+warning - Unused import: 'package:pdf/pdf.dart' - lib\core\pdf_service.dart:2:8 - unused_import
+warning - Unused import: 'package:printing/printing.dart' - lib\core\pdf_service.dart:4:8 - unused_import
+   info - 'Table.fromTextArray' is deprecated and shouldn't be used. Use TableHelper.fromTextArray() instead - lib\core\pdf_service.dart:27:15 - deprecated_member_use
+warning - Unused import: 'package:sqflite/sqflite.dart' - lib\data\repositories\announcement_repository.dart:1:8 - unused_import
+warning - Unused import: 'package:sqflite/sqflite.dart' - lib\data\repositories\auth_repository.dart:1:8 - unused_import
+warning - Unused import: 'package:sqflite/sqflite.dart' - lib\data\repositories\grades_repository.dart:1:8 - unused_import
+warning - Unused import: 'package:sqflite/sqflite.dart' - lib\data\repositories\master_data_repository.dart:1:8 - unused_import
+warning - Unused import: 'package:sqflite/sqflite.dart' - lib\data\repositories\people_repository.dart:1:8 - unused_import
+warning - Unused import: 'package:sqflite/sqflite.dart' - lib\data\repositories\teacher_subjects_repository.dart:1:8 - unused_import
+   info - 'AnnouncementRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\announcement_provider.dart:8:47 - deprecated_member_use_from_same_package
+   info - 'AuthRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\auth_provider.dart:8:31 - deprecated_member_use_from_same_package
+   info - 'GradesRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\grades_provider.dart:8:35 - deprecated_member_use_from_same_package
+   info - 'StudentGradesRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\grades_provider.dart:29:35 - deprecated_member_use_from_same_package
+   info - 'MasterDataRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\master_data_provider.dart:8:43 - deprecated_member_use_from_same_package
+   info - 'PeopleRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\people_provider.dart:9:35 - deprecated_member_use_from_same_package
+   info - 'StudentsByClassRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\people_provider.dart:52:39 - deprecated_member_use_from_same_package
+   info - 'TeacherSubjectsRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\teacher_subjects_provider.dart:8:53 - deprecated_member_use_from_same_package
+  error - Target of URI doesn't exist: '../providers/auth_provider.dart' - lib\presentation\screens\admin\admin_dashboard.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'authControllerProvider' - lib\presentation\screens\admin\admin_dashboard.dart:46:24 - undefined_identifier
+  error - Target of URI doesn't exist: '../../providers/master_data_provider.dart' - lib\presentation\screens\admin\master_data\classes_screen.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'classesControllerProvider' - lib\presentation\screens\admin\master_data\classes_screen.dart:10:36 - undefined_identifier
+  error - Undefined name 'majorsControllerProvider' - lib\presentation\screens\admin\master_data\classes_screen.dart:11:35 - undefined_identifier
+  error - Undefined name 'classesControllerProvider' - lib\presentation\screens\admin\master_data\classes_screen.dart:25:28 - undefined_identifier
+  error - Undefined name 'classesControllerProvider' - lib\presentation\screens\admin\master_data\classes_screen.dart:91:28 - undefined_identifier
+  error - Target of URI doesn't exist: '../../providers/master_data_provider.dart' - lib\presentation\screens\admin\master_data\majors_screen.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'majorsControllerProvider' - lib\presentation\screens\admin\master_data\majors_screen.dart:10:35 - undefined_identifier
+  error - Undefined name 'majorsControllerProvider' - lib\presentation\screens\admin\master_data\majors_screen.dart:23:28 - undefined_identifier
+  error - Undefined name 'majorsControllerProvider' - lib\presentation\screens\admin\master_data\majors_screen.dart:59:26 - undefined_identifier
+  error - Target of URI doesn't exist: '../../providers/master_data_provider.dart' - lib\presentation\screens\admin\master_data\subjects_screen.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'subjectsControllerProvider' - lib\presentation\screens\admin\master_data\subjects_screen.dart:10:37 - undefined_identifier
+  error - Undefined name 'subjectsControllerProvider' - lib\presentation\screens\admin\master_data\subjects_screen.dart:23:28 - undefined_identifier
+  error - Undefined name 'subjectsControllerProvider' - lib\presentation\screens\admin\master_data\subjects_screen.dart:59:26 - undefined_identifier
+  error - Target of URI doesn't exist: '../../providers/people_provider.dart' - lib\presentation\screens\admin\people\students_screen.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../providers/master_data_provider.dart' - lib\presentation\screens\admin\people\students_screen.dart:4:8 - uri_does_not_exist
+  error - Undefined name 'studentsControllerProvider' - lib\presentation\screens\admin\people\students_screen.dart:11:37 - undefined_identifier
+  error - Undefined name 'classesControllerProvider' - lib\presentation\screens\admin\people\students_screen.dart:12:36 - undefined_identifier
+  error - Undefined name 'studentsControllerProvider' - lib\presentation\screens\admin\people\students_screen.dart:105:28 - undefined_identifier
+  error - Target of URI doesn't exist: '../../providers/people_provider.dart' - lib\presentation\screens\admin\people\teachers_screen.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../providers/master_data_provider.dart' - lib\presentation\screens\admin\people\teachers_screen.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../providers/teacher_subjects_provider.dart' - lib\presentation\screens\admin\people\teachers_screen.dart:5:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../../data/models/people_model.dart' - lib\presentation\screens\admin\people\teachers_screen.dart:6:8 - uri_does_not_exist
+  error - Undefined name 'teachersControllerProvider' - lib\presentation\screens\admin\people\teachers_screen.dart:13:37 - undefined_identifier
+  error - Undefined class 'Teacher' - lib\presentation\screens\admin\people\teachers_screen.dart:43:70 - undefined_class
+  error - Undefined name 'subjectsControllerProvider' - lib\presentation\screens\admin\people\teachers_screen.dart:44:37 - undefined_identifier
+  error - The method 'teacherSubjectsControllerProvider' isn't defined for the type 'TeachersScreen' - lib\presentation\screens\admin\people\teachers_screen.dart:45:44 - undefined_method
+  error - The method 'teacherSubjectsControllerProvider' isn't defined for the type 'TeachersScreen' - lib\presentation\screens\admin\people\teachers_screen.dart:68:38 - undefined_method
+  error - Undefined class 'Teacher' - lib\presentation\screens\admin\people\teachers_screen.dart:102:70 - undefined_class
+  error - The method 'teacherSubjectsControllerProvider' isn't defined for the type 'TeachersScreen' - lib\presentation\screens\admin\people\teachers_screen.dart:109:22 - undefined_method
+  error - Undefined name 'teachersControllerProvider' - lib\presentation\screens\admin\people\teachers_screen.dart:161:26 - undefined_identifier
+  error - Target of URI doesn't exist: '../providers/auth_provider.dart' - lib\presentation\screens\student\student_dashboard.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../providers/people_provider.dart' - lib\presentation\screens\student\student_dashboard.dart:5:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../providers/grades_provider.dart' - lib\presentation\screens\student\student_dashboard.dart:6:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../core/pdf_service.dart' - lib\presentation\screens\student\student_dashboard.dart:7:8 - uri_does_not_exist
+  error - Undefined name 'authControllerProvider' - lib\presentation\screens\student\student_dashboard.dart:14:28 - undefined_identifier
+  error - Undefined name 'studentsControllerProvider' - lib\presentation\screens\student\student_dashboard.dart:15:37 - undefined_identifier
+  error - Undefined name 'authControllerProvider' - lib\presentation\screens\student\student_dashboard.dart:24:24 - undefined_identifier
+  error - The method 'studentGradesProvider' isn't defined for the type '_StudentGradesView' - lib\presentation\screens\student\student_dashboard.dart:52:35 - undefined_method
+  error - The method 'studentGradesProvider' isn't defined for the type '_StudentGradesView' - lib\presentation\screens\student\student_dashboard.dart:90:47 - undefined_method
+  error - The method 'PdfService' isn't defined for the type '_StudentGradesView' - lib\presentation\screens\student\student_dashboard.dart:91:39 - undefined_method
+  error - Target of URI doesn't exist: '../providers/auth_provider.dart' - lib\presentation\screens\teacher\teacher_dashboard.dart:3:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../providers/people_provider.dart' - lib\presentation\screens\teacher\teacher_dashboard.dart:4:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../providers/master_data_provider.dart' - lib\presentation\screens\teacher\teacher_dashboard.dart:5:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../providers/teacher_subjects_provider.dart' - lib\presentation\screens\teacher\teacher_dashboard.dart:6:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../providers/grades_provider.dart' - lib\presentation\screens\teacher\teacher_dashboard.dart:7:8 - uri_does_not_exist
+  error - Target of URI doesn't exist: '../../data/models/grade_model.dart' - lib\presentation\screens\teacher\teacher_dashboard.dart:8:8 - uri_does_not_exist
+  error - Undefined name 'authControllerProvider' - lib\presentation\screens\teacher\teacher_dashboard.dart:23:28 - undefined_identifier
+  error - Undefined name 'teachersControllerProvider' - lib\presentation\screens\teacher\teacher_dashboard.dart:27:37 - undefined_identifier
+  error - Undefined name 'authControllerProvider' - lib\presentation\screens\teacher\teacher_dashboard.dart:36:24 - undefined_identifier
+  error - Undefined name 'classesControllerProvider' - lib\presentation\screens\teacher\teacher_dashboard.dart:74:36 - undefined_identifier
+  error - The method 'teacherSubjectsControllerProvider' isn't defined for the type '_TeacherDashboardState' - lib\presentation\screens\teacher\teacher_dashboard.dart:75:44 - undefined_method
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\teacher\teacher_dashboard.dart:83:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\teacher\teacher_dashboard.dart:96:15 - deprecated_member_use
+  error - The method 'studentsByClassProvider' isn't defined for the type '_TeacherDashboardState' - lib\presentation\screens\teacher\teacher_dashboard.dart:109:37 - undefined_method
+  error - The method 'Grade' isn't defined for the type '_GradeInputFormState' - lib\presentation\screens\teacher\teacher_dashboard.dart:178:29 - undefined_method
+  error - Undefined name 'gradesControllerProvider' - lib\presentation\screens\teacher\teacher_dashboard.dart:187:24 - undefined_identifier
+   info - The imported package 'firebase_auth' isn't a dependency of the importing package - lib\screens\home_screen.dart:3:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:firebase_auth/firebase_auth.dart' - lib\screens\home_screen.dart:3:8 - uri_does_not_exist
+  error - Undefined name 'FirebaseAuth' - lib\screens\home_screen.dart:11:18 - undefined_identifier
+   info - Constructors for public widgets should have a named 'key' parameter - lib\screens\login_screen.dart:8:7 - use_key_in_widget_constructors
+   info - Invalid use of a private type in a public API - lib\screens\login_screen.dart:10:3 - library_private_types_in_public_api
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:32:21 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:33:21 - prefer_const_constructors
+   info - Use 'const' literals as arguments to constructors of '@immutable' classes - lib\screens\login_screen.dart:36:21 - prefer_const_literals_to_create_immutables
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:37:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:38:15 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:51:30 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:57:47 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:59:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:63:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:66:30 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:70:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:73:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:75:28 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:82:19 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:87:43 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:92:19 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:96:30 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:102:47 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:104:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:115:40 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:116:39 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:118:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:121:53 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:126:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:131:35 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:135:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:151:43 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:153:40 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:169:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:170:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:176:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:182:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:201:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:209:43 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:211:40 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:240:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:241:42 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:247:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:253:45 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:272:27 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:281:50 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:290:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:293:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:295:53 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:300:37 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:302:46 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:314:19 - prefer_const_constructors
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\screens\login_screen.dart:323:47 - deprecated_member_use
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:331:63 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:334:32 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:336:34 - prefer_const_constructors
+   info - Use 'const' with the constructor to improve performance - lib\screens\login_screen.dart:375:47 - prefer_const_constructors
+   info - Don't use 'BuildContext's across async gaps - lib\screens\register_screen.dart:37:22 - use_build_context_synchronously
+   info - Don't use 'BuildContext's across async gaps - lib\screens\register_screen.dart:41:30 - use_build_context_synchronously
+   info - The imported package 'firebase_auth' isn't a dependency of the importing package - lib\services\auth_service.dart:2:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:firebase_auth/firebase_auth.dart' - lib\services\auth_service.dart:2:8 - uri_does_not_exist
+   info - The imported package 'cloud_firestore' isn't a dependency of the importing package - lib\services\auth_service.dart:3:8 - depend_on_referenced_packages
+  error - Target of URI doesn't exist: 'package:cloud_firestore/cloud_firestore.dart' - lib\services\auth_service.dart:3:8 - uri_does_not_exist
+  error - Undefined class 'FirebaseAuth' - lib\services\auth_service.dart:6:9 - undefined_class
+  error - Undefined name 'FirebaseAuth' - lib\services\auth_service.dart:6:30 - undefined_identifier
+  error - Undefined class 'FirebaseFirestore' - lib\services\auth_service.dart:7:9 - undefined_class
+  error - Undefined name 'FirebaseFirestore' - lib\services\auth_service.dart:7:40 - undefined_identifier
+  error - Undefined class 'UserCredential' - lib\services\auth_service.dart:12:7 - undefined_class
+  error - Undefined name 'FieldValue' - lib\services\auth_service.dart:20:22 - undefined_identifier
+  error - The name 'FirebaseAuthException' isn't a type and can't be used in an on-catch clause - lib\services\auth_service.dart:24:10 - non_type_in_catch_clause
+  error - The name 'FirebaseAuthException' isn't a type and can't be used in an on-catch clause - lib\services\auth_service.dart:43:10 - non_type_in_catch_clause
+

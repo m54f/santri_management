@@ -1,0 +1,13 @@
+﻿Analyzing uts_mobile_teori2...                                  
+
+   info - 'AnnouncementRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\announcement_provider.dart:8:47 - deprecated_member_use_from_same_package
+   info - 'AuthRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\auth_provider.dart:8:31 - deprecated_member_use_from_same_package
+   info - 'GradesRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\grades_provider.dart:8:35 - deprecated_member_use_from_same_package
+   info - 'StudentGradesRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\grades_provider.dart:29:35 - deprecated_member_use_from_same_package
+   info - 'MasterDataRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\master_data_provider.dart:8:43 - deprecated_member_use_from_same_package
+   info - 'PeopleRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\people_provider.dart:9:35 - deprecated_member_use_from_same_package
+   info - 'StudentsByClassRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\people_provider.dart:52:39 - deprecated_member_use_from_same_package
+   info - 'TeacherSubjectsRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\teacher_subjects_provider.dart:8:53 - deprecated_member_use_from_same_package
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\teacher\teacher_dashboard.dart:83:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\teacher\teacher_dashboard.dart:96:15 - deprecated_member_use
+

@@ -1,0 +1,52 @@
+﻿Analyzing uts_mobile_teori2...                                  
+
+  error - Functions must have an explicit list of parameters - lib\core\pdf_service.dart:1:5 - missing_function_parameters
+  error - A function body must be provided - lib\core\pdf_service.dart:1:8 - missing_function_body
+  error - Expected a method, getter, setter or operator declaration - lib\core\pdf_service.dart:1:8 - expected_executable
+   info - Use the generic function type syntax to declare the parameter '' - lib\core\pdf_service.dart:2:7 - use_function_type_syntax_for_parameters
+  error - Undefined class 'Page' - lib\core\pdf_service.dart:2:7 - undefined_class
+  error - Expected an identifier - lib\core\pdf_service.dart:2:14 - missing_identifier
+  error - Named parameters must be enclosed in curly braces ('{' and '}') - lib\core\pdf_service.dart:3:14 - named_parameter_outside_group
+  error - Using a colon as the separator before a default value is no longer supported - lib\core\pdf_service.dart:3:14 - obsolete_colon_for_default_value
+  error - Undefined class 'Context' - lib\core\pdf_service.dart:3:17 - undefined_class
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:4:18 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:5:33 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:7:15 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:9:24 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:9:63 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:9:102 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:11:15 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:12:15 - undefined_identifier
+  error - Undefined name 'student' - lib\core\pdf_service.dart:12:32 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:13:15 - undefined_identifier
+  error - Undefined name 'student' - lib\core\pdf_service.dart:13:31 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:14:15 - undefined_identifier
+  error - Undefined name 'student' - lib\core\pdf_service.dart:14:33 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:15:15 - undefined_identifier
+  error - Undefined name 'pw' - lib\core\pdf_service.dart:16:15 - undefined_identifier
+  error - Undefined name 'grades' - lib\core\pdf_service.dart:20:22 - undefined_identifier
+  error - A function body must be provided - lib\core\pdf_service.dart:34:6 - missing_function_body
+   info - An uninitialized variable should have an explicit type annotation - lib\core\pdf_service.dart:36:5 - prefer_typing_uninitialized_variables
+  error - 'return' can't be used as an identifier because it's a keyword - lib\core\pdf_service.dart:36:5 - expected_identifier_but_got_keyword
+  error - Expected to find ';' - lib\core\pdf_service.dart:36:5 - expected_token
+  error - Variables must be declared using the keywords 'const', 'final', 'var' or a type name - lib\core\pdf_service.dart:36:5 - missing_const_final_var_or_type
+  error - Functions must have an explicit list of parameters - lib\core\pdf_service.dart:36:12 - missing_function_parameters
+  error - The name 'pdf' is already defined - lib\core\pdf_service.dart:36:12 - duplicate_definition
+  error - A function body must be provided - lib\core\pdf_service.dart:36:15 - missing_function_body
+  error - Expected a method, getter, setter or operator declaration - lib\core\pdf_service.dart:36:15 - expected_executable
+  error - A function body must be provided - lib\core\pdf_service.dart:36:22 - missing_function_body
+  error - Expected a method, getter, setter or operator declaration - lib\core\pdf_service.dart:37:3 - expected_executable
+  error - Expected a method, getter, setter or operator declaration - lib\core\pdf_service.dart:38:1 - expected_executable
+   info - 'AnnouncementRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\announcement_provider.dart:8:47 - deprecated_member_use_from_same_package
+   info - 'AuthRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\auth_provider.dart:8:31 - deprecated_member_use_from_same_package
+   info - 'GradesRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\grades_provider.dart:8:35 - deprecated_member_use_from_same_package
+   info - 'StudentGradesRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\grades_provider.dart:29:35 - deprecated_member_use_from_same_package
+   info - 'MasterDataRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\master_data_provider.dart:8:43 - deprecated_member_use_from_same_package
+   info - 'PeopleRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\people_provider.dart:9:35 - deprecated_member_use_from_same_package
+   info - 'StudentsByClassRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\people_provider.dart:52:39 - deprecated_member_use_from_same_package
+   info - 'TeacherSubjectsRepositoryRef' is deprecated and shouldn't be used. Will be removed in 3.0. Use Ref instead - lib\presentation\providers\teacher_subjects_provider.dart:8:53 - deprecated_member_use_from_same_package
+warning - Unused import: '../../../core/pdf_service.dart' - lib\presentation\screens\student\student_dashboard.dart:7:8 - unused_import
+  error - The method 'PdfService' isn't defined for the type '_StudentGradesView' - lib\presentation\screens\student\student_dashboard.dart:91:39 - undefined_method
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\teacher\teacher_dashboard.dart:83:15 - deprecated_member_use
+   info - 'value' is deprecated and shouldn't be used. Use initialValue instead. This will set the initial value for the form field. This feature was deprecated after v3.33.0-1.0.pre - lib\presentation\screens\teacher\teacher_dashboard.dart:96:15 - deprecated_member_use
+
