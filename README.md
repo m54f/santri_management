@@ -1,10 +1,3 @@
-teacher 
-username : guru
-password : guru 
-
-student 
-username : bagus
-password : bagus
 
 # School Academic Information System (SIAKAD)
 
@@ -45,9 +38,9 @@ The app seeds an initial Admin user on first run:
 
 ### How to Use
 1. **Login as Admin**:
-   - Create Majors (e.g., IPA, IPS).
-   - Create Classes (e.g., X IPA 1).
-   - Create Subjects (e.g., Mathematics).
+   - Create Majors
+   - Create Classes 
+   - Create Subjects 
    - Create Teachers (User + NIP).
    - Create Students (User + NIS + Class).
    - **Important**: Go to "Teachers" tab, tap on a teacher, and assign subjects to them.
@@ -63,6 +56,6 @@ The app seeds an initial Admin user on first run:
 
 ## Tech Stack
 - **Flutter**: UI Framework.
-- **SQFlite**: Local Database.
+- **SQFlite**: FIREBASE.
 - **Riverpod**: State Management.
 - **Printing/PDF**: Report generation.
